@@ -1,7 +1,7 @@
 <!DOCTYPE>
 <html lang="en">
   <head>
-    <title>Ukam haqimda</title>
+    <title>Ukam haqida</title>
   </head>
   <body>
     <p>Ukam 9 oylik</p>
